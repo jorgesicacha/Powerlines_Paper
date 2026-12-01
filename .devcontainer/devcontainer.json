@@ -1,0 +1,42 @@
+{
+    "name": "Powerlines Paper",
+    "build": {
+        "dockerfile": "Dockerfile"
+    },
+    //"runArgs": [
+    //    "--userns=keep-id",
+    //    "--security-opt=label=disable"
+    //],
+    // Docker's default /dev/shm is 64 MB; mclapply + INLA workers need more
+    // (the 2026-11-30 overnight toy run died with "Bus error" under 64 MB).
+    "runArgs": [
+        "--shm-size=2g"
+    ],
+    "remoteUser": "vscode",
+    "workspaceFolder": "/workspace",
+    "workspaceMount": "source=${localWorkspaceFolder},target=/workspace,type=bind",
+    "mounts": [
+        "source=powerlines-rlibs,target=/home/vscode/R,type=volume",
+        "source=powerlines-npm,target=/home/vscode/.npm-global,type=volume",
+        // Claude Code state (login, conversation history, memory, user-level
+        // agents). Without this it is wiped on every container rebuild.
+        "source=powerlines-claude,target=/home/vscode/.claude,type=volume"
+    ],
+    "postCreateCommand": "bash /workspace/.devcontainer/setup.sh",
+    "containerEnv": {
+        "R_LIBS_USER": "/home/vscode/R/library"
+    },
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "REditorSupport.r",
+                "ms-toolsai.jupyter"
+            ],
+            "settings": {
+                "terminal.integrated.cwd": "/workspace",
+                "r.rterm.linux": "/usr/local/bin/R",
+                "r.lsp.enabled": true
+            }
+        }
+    }
+}

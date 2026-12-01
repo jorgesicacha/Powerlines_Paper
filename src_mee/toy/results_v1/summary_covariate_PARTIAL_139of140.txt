@@ -1,0 +1,70 @@
+139 result files, 139 OK, 0 failed
+
+==== beta0 ====
+                  tag         model  n   bias  rmse cover post_sd
+ covariate_cestimated  old_naive_ps 20 -4.939 4.995  0.00   0.479
+ covariate_cestimated        old_ps 20 -1.853 1.937  0.05   0.536
+ covariate_cestimated       ps_cond 20 -0.105 0.313  0.95   0.281
+ covariate_cestimated       ps_pref 20 -0.109 0.376  0.95   0.299
+ covariate_cestimated            cs 20 -0.040 0.642  0.85   0.816
+ covariate_cestimated fusion_nopref 20 -0.075 0.175  1.00   0.196
+ covariate_cestimated   fusion_pref 19 -0.074 0.186  1.00   0.201
+
+==== beta_x ====
+                  tag         model  n  bias  rmse cover post_sd
+ covariate_cestimated  old_naive_ps 20 0.889 0.984  0.30   0.343
+ covariate_cestimated        old_ps 20 0.223 0.456  0.90   0.378
+ covariate_cestimated       ps_cond 20 0.023 0.233  0.95   0.198
+ covariate_cestimated       ps_pref 20 0.017 0.250  0.95   0.195
+ covariate_cestimated            cs 20 0.028 0.109  0.95   0.120
+ covariate_cestimated fusion_nopref 20 0.037 0.090  1.00   0.115
+ covariate_cestimated   fusion_pref 19 0.034 0.092  1.00   0.115
+
+==== zeta ====
+                  tag       model  n  bias  rmse cover post_sd
+ covariate_cestimated     ps_pref 20 0.239 0.582 1.000   0.818
+ covariate_cestimated fusion_pref 19 0.166 0.616 0.947   0.633
+
+==== c_cs ====
+                  tag         model  n  bias  rmse cover post_sd
+ covariate_cestimated            cs 20 0.101 0.792 0.950   0.934
+ covariate_cestimated fusion_nopref 20 0.055 0.260 0.850   0.192
+ covariate_cestimated   fusion_pref 19 0.049 0.264 0.895   0.200
+
+==== range1 ====
+                  tag         model  n  bias  rmse cover post_sd
+ covariate_cestimated  old_naive_ps 20 0.552 0.685 1.000   0.743
+ covariate_cestimated        old_ps 20 0.482 0.672 1.000   0.747
+ covariate_cestimated       ps_cond 20 1.419 2.129 0.950   2.409
+ covariate_cestimated       ps_pref 20 1.335 1.991 0.950   2.506
+ covariate_cestimated            cs 20 1.555 1.981 0.900   1.873
+ covariate_cestimated fusion_nopref 20 1.585 1.886 0.900   1.494
+ covariate_cestimated   fusion_pref 19 1.585 1.890 0.947   1.520
+
+==== sigma1 ====
+                  tag         model  n   bias  rmse cover post_sd
+ covariate_cestimated  old_naive_ps 20  1.277 1.297 0.000   0.318
+ covariate_cestimated        old_ps 20  1.228 1.249 0.000   0.317
+ covariate_cestimated       ps_cond 20 -0.116 0.187 1.000   0.180
+ covariate_cestimated       ps_pref 20 -0.135 0.200 1.000   0.180
+ covariate_cestimated            cs 20 -0.197 0.238 0.750   0.124
+ covariate_cestimated fusion_nopref 20 -0.135 0.171 0.750   0.111
+ covariate_cestimated   fusion_pref 19 -0.145 0.183 0.737   0.111
+
+==== predictions (log-intensity on 0.5 km grid; log total abundance) ====
+                  tag         model eta_bias eta_rmse eta_cov eta_width
+ covariate_cestimated  old_naive_ps   -4.206    4.549   0.142     5.666
+ covariate_cestimated        old_ps   -1.189    1.802   0.904     5.684
+ covariate_cestimated       ps_cond   -0.027    0.737   0.867     2.278
+ covariate_cestimated       ps_pref   -0.019    0.766   0.842     2.234
+ covariate_cestimated            cs    0.067    0.803   0.877     3.441
+ covariate_cestimated fusion_nopref    0.019    0.588   0.845     1.699
+ covariate_cestimated   fusion_pref    0.034    0.596   0.836     1.689
+ eta_crps logtot_err logtot_cov    time
+    3.409     -1.867      0.000   4.018
+    1.057      0.339      0.750  10.846
+    0.422     -0.042      0.950   2.898
+    0.442     -0.043      0.950 139.166
+    0.498     -0.025      0.850  82.926
+    0.337     -0.051      0.850  25.846
+    0.342     -0.049      0.895 276.711
